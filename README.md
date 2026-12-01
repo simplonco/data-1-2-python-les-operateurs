@@ -71,10 +71,6 @@ Par exemple, 12334 secondes deviennent 3 heures, 25 minutes et 34 secondes.
 
 Par exemple, 3 heures, 25 minutes et 34 secondes deviennent 12334 secondes.
 
-### Critères de validation
-
-N'oublie pas de soumettre ton lien à la ressource une fois que tu as terminé !
-
 ---
 
 [Voir la solution](solution){:.alert-info}
