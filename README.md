@@ -13,6 +13,12 @@ Dans cette ressource, tu apprendras à manipuler les opérateurs en Python.
 - ✅ Etre en mesure de réaliser des calculs en Python
 - ✅ Savoir écrire des conditions complexes
 
+## Pré-requis
+
+Avoir validé la ressource suivante :
+
+[Voir la ressource "1.1 Python - Les variables"](https://simplonco.github.io/data-1-1-python-les-variables/)
+
 ## Qu'est ce qu'un opérateur en python ?
 
 Un opérateur est un symbole (`+`, `>`, `<=`...) ou un mot réservé (`and`, `or`, `is`...) permettant de réaliser une opération.
